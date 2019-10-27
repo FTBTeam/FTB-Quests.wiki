@@ -21,7 +21,7 @@ Click on task button to submit items from your inventory if the task consumes it
 
 Click on reward button to claim a reward. If the reward name is blue, then it means only one person can claim the reward (It's called Team Reward because the whole team gets one reward (I know, the name is pretty unclear, I will figure out something better)), otherwise, everyone on team will get a copy (default).
 
-Some tasks can't be completed from the GUI alone (e.g. FE / RF or IC2 energy tasks), so you may need to use a Task Screen block. More on task screens [here](task-screens).
+Some tasks can't be completed from the GUI alone (e.g. FE / RF or IC2 energy tasks), so you may need to use a Task Screen block. More on task screens [here](Task-Screens).
 
 ## Developers
 
