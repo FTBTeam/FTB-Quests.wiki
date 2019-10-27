@@ -1,4 +1,4 @@
-- [About](About)
+- [Home](Home)
 - [Frequently Asked Questions](FAQ)
 - [For Modpack Creators](For-Modpack-Creators)
 - [For Mod Creators](For-Mod-Creators)
