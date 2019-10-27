@@ -1,7 +1,7 @@
 # Welcome to the FTB Quests wiki!
 ### FTB Quests is a lightweight, team-based questing mod and is very simple to use.
 
-### If you have a question, visit [FAQ](faq) first!
+### If you have a question, visit [FAQ](FAQ) first!
 
 ## Players
 
