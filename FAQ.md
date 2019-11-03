@@ -18,4 +18,9 @@ Create an Item Filter from Item Filters mod, sneak-right-click to set it's type 
 
 ---
 
+### Can I import quests from Better Questing?
+Yes. Add [this mod](https://cdn.discordapp.com/attachments/303440391124942858/640618188702220308/FTBQuestImporter-1.0.0.jar) to your mods folder and run `/import_to_ftbquests_from_betterquesting` command. Then re-log. It's not guaranteed to work 100% but it should port *most* of quests.
+
+---
+
 ### For more info, visit the [Home](Home) page!
