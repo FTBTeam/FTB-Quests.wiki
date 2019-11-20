@@ -52,5 +52,3 @@ Yes. Add [FTB Quests Importer](https://www.curseforge.com/minecraft/mc-mods/ftb-
 
 ### I have more questions!
 You can join my [Discord server](https://discord.gg/bPFfH6P) and ask there
-
-<iframe src="https://discordapp.com/widget?id=303440391124942858&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>
