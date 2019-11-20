@@ -30,18 +30,18 @@ This mod doesn't add any quests on it's own, you need to add them yourself or pl
 
 ---
 
+### I want to create or edit quests with this mod, how do I do it?
+Visit [For Modpack Creators](For-Modpack-Creators) page for info.
+
+---
+
 ### How can I submit power or other quests that don't have items?
 Make a [Task Screen](Task-Screens) block, select it's task, and connect cables/pipes.
 
 ---
 
-### How do I edit quests?
-Type `/ftbquests editing_mode` in chat.
-
----
-
 ### How to use Ore Dictionary items?
-Add item that has OD name as task. Right-click on task, click `Convert to Ore Dictionary item`.
+Create a regular Item Task, right-click on the task and click `Convert to Ore Dictionary item`.
 
 ---
 
