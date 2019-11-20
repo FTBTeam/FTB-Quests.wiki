@@ -3,6 +3,11 @@ This mod doesn't add any quests on it's own, you need to add them yourself or pl
 
 ---
 
+### I want to make or edit quests with this mod, how do I do it?
+Visit [For Modpack Creators](For-Modpack-Creators) page
+
+---
+
 ### How can I submit power or other quests that don't have items?
 Make a [Task Screen](Task-Screens) block, select it's task, and connect cables/pipes.
 
