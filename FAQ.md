@@ -3,8 +3,8 @@ This mod doesn't add any quests on it's own, you need to add them yourself or pl
 
 ---
 
-### I want to make or edit quests with this mod, how do I do it?
-Visit [For Modpack Creators](For-Modpack-Creators) page
+### I want to create or edit quests with this mod, how do I do it?
+Visit [For Modpack Creators](For-Modpack-Creators) page for info.
 
 ---
 
@@ -13,13 +13,8 @@ Make a [Task Screen](Task-Screens) block, select it's task, and connect cables/p
 
 ---
 
-### How do I edit quests?
-Type `/ftbquests editing_mode` in chat.
-
----
-
 ### How to use Ore Dictionary items?
-Create an Item Filter from Item Filters mod, sneak-right-click to set it's type to Ore Dictionary Name and right-click to change ore name. Then use the filter from your inventory for Item Task.
+Create a regular Item Task, right-click on the task and click `Convert to Ore Dictionary item`
 
 ---
 
