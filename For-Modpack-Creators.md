@@ -19,3 +19,4 @@ Most objects have  Reset Progress and Complete Instantly available for testing p
 - `Ctrl`+`A` to select all quests in chapter
 - `Ctrl`+`D` to deselect all quests in chapter
 - `Ctrl`+`arrow key` to move selected quests by one slot
+- `R` to toggle ruler
