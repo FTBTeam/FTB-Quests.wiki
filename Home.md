@@ -40,6 +40,11 @@ Make a [Task Screen](Task-Screens) block, select it's task, and connect cables/p
 
 ---
 
+### How can I reset or force complete quests?
+Run `/ftbquests editing_mode` and right-click on quests you want to change.
+
+---
+
 ### How to use Ore Dictionary items?
 Create a regular Item Task, right-click on the task and click `Convert to Ore Dictionary item`.
 
